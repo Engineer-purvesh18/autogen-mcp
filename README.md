@@ -2,6 +2,10 @@
 
 Learning basic mcp thing and user interface
 
-<!-- daily-quote-start -->
-> "Success is liking yourself, liking what you do, and liking how you do it." - Maya Angelou
-<!-- daily-quote-end -->
+<!-- QUOTE:START -->
+> "It takes half your life before you discover life is a do-it-yourself project."
+>
+> — Napoleon Hill
+
+_Updated 2026-12-11_
+<!-- QUOTE:END -->
