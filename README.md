@@ -3,9 +3,9 @@
 Learning basic mcp thing and user interface
 
 <!-- QUOTE:START -->
-> "It takes half your life before you discover life is a do-it-yourself project."
+> "Where ever you are, you are one with the clouds and one with the sun and the stars you see. You are one with everything."
 >
-> — Napoleon Hill
+> — Shunryu Suzuki
 
-_Updated 2026-12-11_
+_Updated 2026-12-12_
 <!-- QUOTE:END -->
