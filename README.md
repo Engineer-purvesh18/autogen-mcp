@@ -3,9 +3,9 @@
 Learning basic mcp thing and user interface
 
 <!-- QUOTE:START -->
-> "We can see through others only when we can see through ourselves."
+> "Dreams are the royal road to the unconscious."
 >
-> — Bruce Lee
+> — Sigmund Freud
 
-_Updated 2026-12-14_
+_Updated 2026-12-15_
 <!-- QUOTE:END -->
