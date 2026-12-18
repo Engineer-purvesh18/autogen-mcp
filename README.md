@@ -3,9 +3,9 @@
 Learning basic mcp thing and user interface
 
 <!-- QUOTE:START -->
-> "Magic is believing in yourself, if you can do that, you can make anything happen."
+> "Keep your eyes on the goal, and just keep taking the next step towards completing it."
 >
-> — Johann Wolfgang von Goethe
+> — John Carmack
 
-_Updated 2026-12-17_
+_Updated 2026-12-18_
 <!-- QUOTE:END -->
