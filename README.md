@@ -3,9 +3,9 @@
 Learning basic mcp thing and user interface
 
 <!-- QUOTE:START -->
-> "Keep your eyes on the goal, and just keep taking the next step towards completing it."
+> "Anyone who reads a book with a sense of obligation does not understand the art of reading."
 >
-> — John Carmack
+> — Lin Yutang
 
-_Updated 2026-12-18_
+_Updated 2026-12-19_
 <!-- QUOTE:END -->
