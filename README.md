@@ -3,9 +3,9 @@
 Learning basic mcp thing and user interface
 
 <!-- QUOTE:START -->
-> "Difficulties strengthen the mind, as labor does the body."
+> "It is the greatest of all mistakes to do nothing because you can only do little; do something."
 >
-> — Seneca
+> — Sydney Smith
 
-_Updated 2026-12-20_
+_Updated 2026-12-21_
 <!-- QUOTE:END -->
