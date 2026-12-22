@@ -9,3 +9,10 @@ Learning basic mcp thing and user interface
 
 _Updated 2026-12-22_
 <!-- QUOTE:END -->
+
+
+## 2026-12-22
+
+Added a small, self-contained Python example at `examples/20261222_mcp_notion_agent.py`.
+It demonstrates a minimal AutoGen-style agent routing a request to a mocked Notion MCP client.
+This keeps the repo runnable without external dependencies while documenting the intended integration shape.
