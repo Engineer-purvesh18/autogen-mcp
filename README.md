@@ -16,3 +16,10 @@ _Updated 2026-12-22_
 Added a small, self-contained Python example at `examples/20261222_mcp_notion_agent.py`.
 It demonstrates a minimal AutoGen-style agent routing a request to a mocked Notion MCP client.
 This keeps the repo runnable without external dependencies while documenting the intended integration shape.
+
+
+## 2026-12-23
+
+Added a new self-contained Python example at `examples/20261223_mcp_notion_todo_agent.py`.
+It demonstrates a minimal AutoGen-style agent that routes a todo request to a mocked Notion MCP client, keeping the repo runnable without external dependencies.
+
