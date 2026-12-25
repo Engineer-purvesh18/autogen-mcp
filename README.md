@@ -29,3 +29,10 @@ It demonstrates a minimal AutoGen-style agent that routes a todo request to a mo
 
 Added a small, self-contained Python example at `examples/20261224_mcp_notion_daily_note_agent.py`.
 It shows a minimal AutoGen-style agent routing a daily note request to a mocked Notion MCP client while staying runnable without external dependencies.
+
+
+## 2026-12-25
+
+Added a new self-contained Python example at `examples/20261225_mcp_notion_meeting_note_agent.py`.
+It demonstrates a minimal AutoGen-style agent that turns a meeting-note request into a mocked Notion MCP page creation, keeping the repository runnable without external dependencies.
+
