@@ -43,3 +43,10 @@ It demonstrates a minimal AutoGen-style agent that turns a meeting-note request 
 Added a small, self-contained Python example at `examples/20261226_mcp_prompt_summary_agent.py`.
 It demonstrates a minimal AutoGen-style agent that turns a prompt into a mocked Notion MCP summary page while keeping the repository runnable without external dependencies.
 
+
+
+## 2026-12-27
+
+Added a small, self-contained Python example at `examples/20261227_mcp_notion_reminder_agent.py`.
+It demonstrates a minimal AutoGen-style agent that turns a reminder request into a mocked Notion MCP page creation while keeping the repository runnable without external dependencies.
+
