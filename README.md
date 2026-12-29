@@ -56,3 +56,10 @@ It demonstrates a minimal AutoGen-style agent that turns a reminder request into
 
 Added a small, self-contained Python example at `examples/20261228_mcp_notion_checklist_agent.py`.
 It demonstrates a minimal AutoGen-style agent that turns a checklist request into a mocked Notion MCP page creation while keeping the repository runnable without external dependencies.
+
+
+## 2026-12-29
+
+Added a small, self-contained Python example at `examples/20261229_mcp_notion_welcome_note_agent.py`.
+It demonstrates a minimal AutoGen-style agent that routes a welcome-note request to a mocked Notion MCP client while keeping the repository runnable without external dependencies.
+
