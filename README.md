@@ -69,3 +69,10 @@ It demonstrates a minimal AutoGen-style agent that routes a welcome-note request
 
 Added a small, self-contained Python example at `examples/20261230_mcp_notion_task_plan_agent.py`.
 It demonstrates a minimal AutoGen-style agent that turns a task-planning request into a mocked Notion MCP page payload while keeping the repository runnable without external dependencies.
+
+
+## 2026-12-31
+
+Added a small, self-contained Python example at `examples/20261231_mcp_notion_agenda_agent.py`.
+It demonstrates a minimal AutoGen-style agent that turns a meeting topic into a mocked Notion MCP agenda page while keeping the repository runnable without external dependencies.
+
